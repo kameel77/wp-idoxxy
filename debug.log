@@ -1,0 +1,45 @@
+[20-Oct-2025 12:02:55 UTC] Sending document to Idoxxy: kamil.tonkowicz+1@gmail.com - 9ba012d7-6e59-4600-a0ef-7161e13f2c46
+[20-Oct-2025 12:02:55 UTC] Idoxxy API error: Invalid response code: 401
+[20-Oct-2025 12:02:55 UTC] Idoxxy API response: {"error":"invalid_token","error_description":"Cannot convert access token to JSON"}
+[20-Oct-2025 12:08:01 UTC] Sending document to Idoxxy: kamil.tonkowicz+1@gmail.com - 9ba012d7-6e59-4600-a0ef-7161e13f2c46
+[20-Oct-2025 12:08:01 UTC] Idoxxy API error: Invalid response code: 404
+[20-Oct-2025 12:08:01 UTC] Idoxxy API response: <!doctype html><html lang="en"><head><title>HTTP Status 404 – Not Found</title><style type="text/css">body {font-family:Tahoma,Arial,sans-serif;} h1, h2, h3, b {color:white;background-color:#525D76;} h1 {font-size:22px;} h2 {font-size:16px;} h3 {font-size:14px;} p {font-size:12px;} a {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style></head><body><h1>HTTP Status 404 – Not Found</h1></body></html>
+[20-Oct-2025 12:19:23 UTC] Idoxxy API Request: GET https://api.idoxxy.com/user/filter?email=kamil.tonkowicz%2B1%40gmail.com
+[20-Oct-2025 12:19:23 UTC] Idoxxy API Response Code: 200
+[20-Oct-2025 12:19:23 UTC] Idoxxy API Response Body: {"content":[],"pageable":{"sort":{"unsorted":false,"sorted":true,"empty":false},"pageNumber":0,"pageSize":10,"offset":0,"paged":true,"unpaged":false},"totalElements":0,"totalPages":0,"last":true,"numberOfElements":0,"size":10,"number":0,"sort":{"unsorted":false,"sorted":true,"empty":false},"first":true,"empty":true}
+[20-Oct-2025 12:19:23 UTC] Idoxxy: Customer not found, creating new one.
+[20-Oct-2025 12:19:23 UTC] Idoxxy API Request: POST https://api.idoxxy.com/customer
+[20-Oct-2025 12:19:23 UTC] Idoxxy API Request Body: Array
+(
+    [email] => kamil.tonkowicz+1@gmail.com
+    [firstName] => Kamil
+    [lastName] => Tonkowicz
+)
+
+[20-Oct-2025 12:19:24 UTC] Idoxxy API Response Code: 201
+[20-Oct-2025 12:19:24 UTC] Idoxxy API Response Body: {"email":"kamil.tonkowicz+1@gmail.com","accountId":"a9d2cede-c94a-42c5-8b99-e410b918dba9","createdAt":"2025-10-20T12:19:23.730534110Z","updatedAt":null,"firstName":"Kamil","lastName":"Tonkowicz","userId":"3c6e9912-1ee0-47e9-9e75-c72f3a3b3df0","id":"9dbbca4a-c3eb-403a-b9eb-a54fb76ef1d1"}
+[20-Oct-2025 12:19:24 UTC] Idoxxy API Request: POST https://api.idoxxy.com/groups?groupName=WP+User%3A+kamil.tonkowicz%2B1%40gmail.com+-+68f628cc2ed2f
+[20-Oct-2025 12:19:24 UTC] Idoxxy API Request Body: Array
+(
+    [0] => 9dbbca4a-c3eb-403a-b9eb-a54fb76ef1d1
+)
+
+[20-Oct-2025 12:19:24 UTC] Idoxxy API Response Code: 201
+[20-Oct-2025 12:19:24 UTC] Idoxxy API Response Body: {"id":"a58f9dce-c66d-43a9-90c8-410ff7cbe4aa","groupName":"WP User: kamil.tonkowicz+1@gmail.com - 68f628cc2ed2f","createdAt":"2025-10-20T12:19:24.338931719Z","updatedAt":null,"customers":[{"id":"9dbbca4a-c3eb-403a-b9eb-a54fb76ef1d1","email":"kamil.tonkowicz+1@gmail.com","createdAt":"2025-10-20T12:19:23.730534Z","updatedAt":null,"firstName":"Kamil","lastName":"Tonkowicz"}],"deferred":false}
+[20-Oct-2025 12:19:24 UTC] Idoxxy API Request: PUT https://api.idoxxy.com/documents/9ba012d7-6e59-4600-a0ef-7161e13f2c46/assign-group
+[20-Oct-2025 12:19:24 UTC] Idoxxy API Request Body: Array
+(
+    [groupIds] => Array
+        (
+            [0] => a58f9dce-c66d-43a9-90c8-410ff7cbe4aa
+        )
+
+    [customerIds] => Array
+        (
+        )
+
+)
+
+[20-Oct-2025 12:19:24 UTC] Idoxxy API Response Code: 200
+[20-Oct-2025 12:19:24 UTC] Idoxxy API Response Body: {"userId":"3c6e9912-1ee0-47e9-9e75-c72f3a3b3df0","documentName":"Regulamin serwisu","versions":[{"fileId":"f33dfa6a-9b08-40ec-9c12-b56d8df4fe8d","versionId":"Tc2tkcmft7zS0JcOVJjEAAP8LDxgH_ER","validFrom":"2025-10-17T15:05:00Z","validTo":null,"createdAt":"2025-10-17T15:03:26.069687Z","updatedAt":null,"id":"0cfe6fd7-909c-4d50-b5f5-8b4a92b94fb8","scheduled":false,"versionStatus":"Active"}],"documentType":"GROUP","assignedIds":["a58f9dce-c66d-43a9-90c8-410ff7cbe4aa"],"id":"9ba012d7-6e59-4600-a0ef-7161e13f2c46","createdAt":"2025-10-17T15:03:26.069684Z","updatedAt":"2025-10-20T12:19:24.472387828Z","currentVersion":{"fileId":"f33dfa6a-9b08-40ec-9c12-b56d8df4fe8d","versionId":"Tc2tkcmft7zS0JcOVJjEAAP8LDxgH_ER","validFrom":"2025-10-17T15:05:00Z","validTo":null,"createdAt":"2025-10-17T15:03:26.069687Z","updatedAt":null,"id":"0cfe6fd7-909c-4d50-b5f5-8b4a92b94fb8","scheduled":false,"versionStatus":"Active"}}
+[20-Oct-2025 12:19:24 UTC] Idoxxy: Document assigned to group successfully.
